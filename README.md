@@ -1,15 +1,16 @@
 # yuyu-Portfolio
 
 Originally developed in 2020 as a reference portfolio web design for a
-friend's university application; modernized to v2.0 in 2026. Live demo: https://asrock0805.github.io/yuyu-Portfolio/
+friend's university application; modernized in 2026. Live demo: https://asrock0805.github.io/yuyu-Portfolio/
 
-## v1.0 vs. v2.0
+## Original vs. Current
 
-| Aspect | v1.0 (2020) | v2.0 (2026) |
+| Aspect | Original (2020) | Current (2026) |
 |---|---|---|
 | Stack | jQuery, Bootstrap, FontAwesome | Astro 5, TypeScript strict, Tailwind CSS v4 |
-| Images | 44.2 MB originals with EXIF | WebP, EXIF stripped |
+| Images | Uncompressed originals with EXIF | 9 WebP assets, 844 KB total, EXIF stripped |
 | Hosting | Static files | GitHub Pages project subpath |
+| Icons | None | SVG/PNG plus `favicon.ico` with cache-busting query |
 | External requests | CDN libraries | Zero external CDN |
 
 ## Develop

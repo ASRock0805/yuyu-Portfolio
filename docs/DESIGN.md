@@ -18,7 +18,7 @@ flowchart LR
 
 ## 3. Media Optimization Strategy
 
-Originals (44.2 MB) were resized (banner at most 1600 px, artworks at
+Originals were resized (banner at most 1600 px, artworks at
 most 1200 px), converted to WebP at quality 80, and re-encoded without
 EXIF metadata, yielding under 1 MB total. Intrinsic dimensions and lazy
 loading prevent layout shift.
@@ -32,3 +32,5 @@ and images resolve through `import.meta.env.BASE_URL`.
 
 - The legacy video page's external embeds were dropped.
 - Artwork titles are category-based; original captions were minimal.
+
+Icons ship as SVG/PNG plus `favicon.ico` with a cache-busting query.
