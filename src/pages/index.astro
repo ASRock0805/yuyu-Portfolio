@@ -1,11 +1,11 @@
 ---
 /** Home page with banner and category entry points. */
 import Base from "../layouts/Base.astro";
-const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 ---
 <Base title="首頁">
   <h1>Yu Yu's Portfolio</h1>
   <p>手繪與電腦繪圖作品集。原始版本為 2020 年大學申請作品集參考設計，2026 年以現代前端架構重構，圖片全面最佳化為 WebP。</p>
-  <img src={`${base}/images/banner.webp`} alt="作品集主視覺" width="1600" height="900" loading="lazy" />
-  <p><a href={`${base}/gallery/`}>瀏覽作品畫廊 →</a></p>
+  <img src={`${base}images/banner.webp`} alt="作品集主視覺" width="1600" height="900" loading="lazy" />
+  <p><a href={`${base}gallery/`}>瀏覽作品畫廊 →</a></p>
 </Base>

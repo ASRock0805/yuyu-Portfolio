@@ -2,7 +2,7 @@
 /** Gallery page: responsive artwork grid grouped by category. */
 import Base from "../layouts/Base.astro";
 import { artworks } from "../data/artworks";
-const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 const categories = [...new Set(artworks.map((a) => a.category))];
 ---
 <Base title="作品畫廊">
@@ -13,7 +13,7 @@ const categories = [...new Set(artworks.map((a) => a.category))];
       <div class="grid">
         {artworks.filter((a) => a.category === cat).map((a) => (
           <figure>
-            <img src={`${base}/${a.src}`} alt={a.alt} width={a.width} height={a.height} loading="lazy" />
+            <img src={`${base}${a.src}`} alt={a.alt} width={a.width} height={a.height} loading="lazy" />
             <figcaption>{a.alt}</figcaption>
           </figure>
         ))}
