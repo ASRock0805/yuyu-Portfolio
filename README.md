@@ -1,5 +1,7 @@
 # yuyu-Portfolio
 
+![Astro TypeScript](https://img.shields.io/badge/Astro-TypeScript-0F4C81?style=flat-square&labelColor=24292F) ![Portfolio Illustration](https://img.shields.io/badge/Portfolio-Illustration-0F766E?style=flat-square&labelColor=24292F) [![Live Site](https://img.shields.io/badge/Live-Site-9A3412?style=flat-square&labelColor=24292F)](https://asrock0805.github.io/yuyu-Portfolio/) ![License Dual-MIT Code / Art Reserved](https://img.shields.io/badge/License-Dual--MIT%20Code%20%2F%20Art%20Reserved-475569?style=flat-square&labelColor=24292F)
+
 Originally developed in 2020 as a reference portfolio web design for a
 friend's university application; modernized in 2026. Live demo: https://asrock0805.github.io/yuyu-Portfolio/
 
